@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>India's Golden Past - Journey Through 5000 Years of Rich Heritage</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Animated Landing Page -->
+  <div id="landing-page" class="landing-page">
+    <div class="landing-content">
+      <div class="logo-container">
+        <span class="symbol">🪷</span>
+        <h1 class="landing-title">India's Golden Past</h1>
+        <span class="symbol">☸</span>
+      </div>
+      <p class="landing-tagline">Journey Through 5000 Years of Rich Heritage</p>
+      <button id="skip-intro" class="skip-btn">Skip Introduction</button>
+    </div>
+  </div>
+
+  <!-- Main Website -->
+  <div id="main-website" class="main-website hidden">
+    <!-- Navigation Header -->
+    <header class="header">
+      <nav class="navbar">
+        <div class="nav-brand">
+          <span class="brand-symbol">🪷</span>
+          <span class="brand-text">India's Golden Past</span>
+        </div>
+        <div class="nav-toggle" id="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#ancient" class="nav-link">Ancient History</a></li>
+          <li><a href="#medieval" class="nav-link">Medieval History</a></li>
+          <li><a href="#modern" class="nav-link">Modern History</a></li>
+          <li><a href="#culture" class="nav-link">Culture & Arts</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Content Sections -->
+    <main id="content">
+      <section id="home" class="content-section active">
+        <h1>Welcome to India's Golden Past</h1>
+        <p>Explore the rich and diverse history of India from ancient times to modern era.</p>
+      </section>
+
+      <section id="ancient" class="content-section">
+        <h1>Ancient History</h1>
+        <p>From Indus Valley Civilization to Gupta Empire (3300 BCE - 550 CE)</p>
+      </section>
+
+      <section id="medieval" class="content-section">
+        <h1>Medieval History</h1>
+        <p>Delhi Sultanate to Mughal Empire (550 CE - 1750 CE)</p>
+      </section>
+
+      <section id="modern" class="content-section">
+        <h1>Modern History</h1>
+        <p>Colonial Period to Independence (1750 CE - 1947 CE)</p>
+      </section>
+
+      <section id="culture" class="content-section">
+        <h1>Culture & Arts</h1>
+        <p>Rich Cultural Heritage of India</p>
+      </section>
+
+      <section id="about" class="content-section">
+        <h1>About</h1>
+        <p>This website is dedicated to preserving and sharing the rich heritage of India. Our mission is to make Indian
+          history accessible to everyone.</p>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+      <ul class="footer-links">
+        <li><a href="#terms">Terms & Conditions</a></li>
+        <li><a href="#privacy">Privacy Policy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p>&copy; 2025 India's Golden Past. All rights reserved.</p>
+    </footer>
+
+    <!-- Terms & Privacy & Contact Sections -->
+    <section id="terms" class="hidden">
+      <h2>Terms and Conditions</h2>
+      <p>Standard website terms and conditions.</p>
+    </section>
+
+    <section id="privacy" class="hidden">
+      <h2>Privacy Policy</h2>
+      <p>Details about how user data is handled and protected.</p>
+    </section>
+
+    <section id="contact" class="hidden">
+      <h2>Contact Us</h2>
+      <form id="contact-form">
+        <label for="name">Name:</label><br />
+        <input type="text" id="name" name="name" required /><br />
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required /><br />
+        <label for="message">Message:</label><br />
+        <textarea id="message" name="message" rows="4" required></textarea><br />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>

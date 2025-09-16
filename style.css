@@ -1,0 +1,143 @@
+:root {
+  --cream: #fdf6e3;
+  --gold-light: #ffd700;
+  --gold-dark: #daa520;
+  --text-color: #3e2f1c;
+  --background: var(--cream);
+  --accent: var(--gold-light);
+}
+
+body,
+html {
+  margin: 0;
+  padding: 0;
+  background: var(--background);
+  color: var(--text-color);
+  font-family: 'Georgia', serif;
+}
+
+.hidden {
+  display: none;
+}
+
+.landing-page {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: var(--background);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 3s ease forwards;
+  z-index: 1000;
+}
+
+.landing-content {
+  text-align: center;
+}
+
+.lotus-symbol {
+  font-size: 8rem;
+  color: var(--accent);
+  animation: pulse 3s infinite;
+}
+
+.ashoka-chakra {
+  font-size: 6rem;
+  color: var(--gold-dark);
+  margin: 10px 0;
+  animation: spin 3s linear infinite;
+}
+
+.landing-title {
+  font-size: 3rem;
+  font-weight: bold;
+  color: var(--gold-dark);
+  margin: 10px 0;
+}
+
+.landing-subtitle {
+  font-size: 1.2rem;
+  margin-top: 10px;
+  color: var(--text-color);
+}
+
+.skip-btn {
+  margin-top: 20px;
+  background: var(--gold-light);
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  color: var(--background);
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.skip-btn:hover {
+  background: var(--gold-dark);
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.6;
+    transform: scale(1.1);
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Navigation Bar */
+
+.navbar {
+  background: var(--background);
+  border-bottom: 2px solid var(--gold-light);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  font-family: 'Georgia', serif;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.75rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  color: var(--gold-dark);
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+/* Additional styles can be fleshed out as needed */
